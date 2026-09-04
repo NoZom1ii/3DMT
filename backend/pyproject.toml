@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mt3d-backend"
+version = "0.1.0"
+description = "Validated backend tooling for MT 3D GIS data"
+readme = "README.md"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+  "fastapi>=0.116,<1",
+  "numpy>=2.3,<3",
+  "pyshp>=2.3,<3",
+  "pyproj>=3.7,<4",
+  "python-multipart>=0.0.20,<1",
+  "uvicorn>=0.35,<1",
+]
+
+[project.optional-dependencies]
+dev = [
+  "httpx2>=2,<3",
+  "pytest>=8.3,<10",
+]
+
+[project.scripts]
+mt3d = "mt3d_backend.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+mt3d_backend = ["resources/faults/*.geojson", "resources/faults/*.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

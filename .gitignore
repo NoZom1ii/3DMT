@@ -1,0 +1,29 @@
+# JavaScript / frontend
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+*.log
+
+# Python / backend (future)
+backend/.venv/
+backend/**/__pycache__/
+backend/.pytest_cache/
+*.egg-info/
+*.py[cod]
+
+# Local secrets and editor state
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Large or generated scientific data: keep outside Git by default
+data/
+storage/
+*.rho
+*.xyz
+*.nc
+*.zarr/
