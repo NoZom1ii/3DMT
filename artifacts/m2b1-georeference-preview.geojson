@@ -1,0 +1,2439 @@
+{
+  "type": "FeatureCollection",
+  "name": "mt3d_georeference_preview",
+  "crs_note": "RFC 7946 WGS84 longitude/latitude",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.166,
+          32.141
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "554",
+        "local_northing_m": 16205.012,
+        "local_easting_m": 109928.079,
+        "residual_m": 63.864749474748955
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.124,
+          32.33
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "558",
+        "local_northing_m": 37102.792,
+        "local_easting_m": 105778.693,
+        "residual_m": 60.84192574331801
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.623,
+          32.19
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "3034",
+        "local_northing_m": 23549.883,
+        "local_easting_m": -224083.853,
+        "residual_m": 52.33207108419055
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.841,
+          32.146
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "3036",
+        "local_northing_m": 18227.878,
+        "local_easting_m": -203607.931,
+        "residual_m": 31.05385308664431
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.076,
+          32.009
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "3038",
+        "local_northing_m": 2565.859,
+        "local_easting_m": -181717.152,
+        "residual_m": 30.212270398165764
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.318,
+          31.955
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "3040",
+        "local_northing_m": -3802.559,
+        "local_easting_m": -158922.922,
+        "residual_m": 49.11693014446331
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.55,
+          31.924
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "3042",
+        "local_northing_m": -7558.364,
+        "local_easting_m": -137117.053,
+        "residual_m": 54.587996102986175
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.783,
+          31.941
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "3044",
+        "local_northing_m": -5868.642,
+        "local_easting_m": -115018.738,
+        "residual_m": 37.73758545912609
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.015,
+          31.849
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "3046",
+        "local_northing_m": -16279.975,
+        "local_easting_m": -93221.296,
+        "residual_m": 44.430436969729264
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.25,
+          31.796
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "3048",
+        "local_northing_m": -22357.174,
+        "local_easting_m": -71003.983,
+        "residual_m": 13.639376038629466
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.489,
+          31.8
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "3050",
+        "local_northing_m": -22078.899,
+        "local_easting_m": -48366.265,
+        "residual_m": 28.72528489944027
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.71,
+          31.871
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "3052",
+        "local_northing_m": -14258.632,
+        "local_easting_m": -27393.546,
+        "residual_m": 49.88263027487339
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.175,
+          32.081
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "3056",
+        "local_northing_m": 9025.939,
+        "local_easting_m": 16533.509,
+        "residual_m": 41.64991727820245
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.403,
+          32.085
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "3058",
+        "local_northing_m": 9526.81,
+        "local_easting_m": 37985.868,
+        "residual_m": 42.41971734000053
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.646,
+          32.16
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "3060",
+        "local_northing_m": 17961.279,
+        "local_easting_m": 60899.251,
+        "residual_m": 29.281153796271294
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.872,
+          32.099
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "3062",
+        "local_northing_m": 11285.088,
+        "local_easting_m": 82270.245,
+        "residual_m": 38.45079520670681
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.111,
+          32.121
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "3064",
+        "local_northing_m": 13943.572,
+        "local_easting_m": 104791.832,
+        "residual_m": 35.05370200874348
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.337,
+          31.971
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "3066",
+        "local_northing_m": -2427.461,
+        "local_easting_m": 126302.796,
+        "residual_m": 45.75955870417209
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.009,
+          31.001
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08631",
+        "local_northing_m": -108969.535,
+        "local_easting_m": -190061.575,
+        "residual_m": 34.0891816199898
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.106,
+          31.014
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08631e10",
+        "local_northing_m": -107790.799,
+        "local_easting_m": -180837.177,
+        "residual_m": 81.75073953342147
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.313,
+          31.047
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08631e30",
+        "local_northing_m": -104361.934,
+        "local_easting_m": -161014.375,
+        "residual_m": 43.6487231719795
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.005,
+          31.118
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08631n10",
+        "local_northing_m": -96041.313,
+        "local_easting_m": -190227.257,
+        "residual_m": 13.841400023005697
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.011,
+          31.261
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08631n30",
+        "local_northing_m": -80186.41,
+        "local_easting_m": -189367.039,
+        "residual_m": 5.809201643378816
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.001,
+          31.503
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08631n50",
+        "local_northing_m": -53377.072,
+        "local_easting_m": -189848.262,
+        "residual_m": 29.816539061916583
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.008,
+          30.909
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08631s10",
+        "local_northing_m": -119265.316,
+        "local_easting_m": -190330.642,
+        "residual_m": 75.33025664767837
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.08,
+          30.727
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08631s30",
+        "local_northing_m": -139563.123,
+        "local_easting_m": -183853.621,
+        "residual_m": 84.47103966358473
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.214,
+          30.607
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08631s50",
+        "local_northing_m": -153080.176,
+        "local_easting_m": -171209.231,
+        "residual_m": 84.90299459234433
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.894,
+          31.029
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08631w10",
+        "local_northing_m": -105758.308,
+        "local_easting_m": -201002.234,
+        "residual_m": 64.74344773460153
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.682,
+          31.046
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08631w30",
+        "local_northing_m": -103391.001,
+        "local_easting_m": -221177.247,
+        "residual_m": 16.120734303607815
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.027,
+          31.87
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08632",
+        "local_northing_m": -12690.115,
+        "local_easting_m": -186670.45,
+        "residual_m": 58.38957198659407
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.137,
+          31.868
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08632e10",
+        "local_northing_m": -13090.328,
+        "local_easting_m": -176232.687,
+        "residual_m": 41.68294210499631
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.001,
+          31.951
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08632n10",
+        "local_northing_m": -3638.166,
+        "local_easting_m": -188890.648,
+        "residual_m": 72.26630651715143
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.818,
+          32.019
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08632n20",
+        "local_northing_m": 4175.087,
+        "local_easting_m": -206091.769,
+        "residual_m": 32.56026287992114
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.03,
+          32.139
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08632n30",
+        "local_northing_m": 17085.845,
+        "local_easting_m": -185833.131,
+        "residual_m": 31.941555780690216
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.966,
+          32.293
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08632n50",
+        "local_northing_m": 34257.135,
+        "local_easting_m": -191516.336,
+        "residual_m": 4.994267618605386
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.094,
+          31.804
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08632s10",
+        "local_northing_m": -20149.708,
+        "local_easting_m": -180386.743,
+        "residual_m": 29.4390094163541
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.035,
+          31.621
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08632s30",
+        "local_northing_m": -40288.078,
+        "local_easting_m": -186422.121,
+        "residual_m": 75.00551656649925
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.977,
+          31.449
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08632s50",
+        "local_northing_m": -59330.899,
+        "local_easting_m": -192254.408,
+        "residual_m": 49.70229403317449
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.914,
+          31.876
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08632w10",
+        "local_northing_m": -11863.176,
+        "local_easting_m": -197276.233,
+        "residual_m": 23.455556459581945
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.699,
+          31.919
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08632w30",
+        "local_northing_m": -6700.639,
+        "local_easting_m": -217601.335,
+        "residual_m": 70.02541673686108
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.872,
+          31.011
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08731",
+        "local_northing_m": -109025.025,
+        "local_easting_m": -107718.633,
+        "residual_m": 47.4923577169539
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.964,
+          31.037
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08731e10",
+        "local_northing_m": -106272.035,
+        "local_easting_m": -98898.986,
+        "residual_m": 23.29834004622106
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.125,
+          31.128
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08731e30",
+        "local_northing_m": -96275.693,
+        "local_easting_m": -83408.957,
+        "residual_m": 45.259121839524134
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.882,
+          31.062
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08731n5",
+        "local_northing_m": -103410.345,
+        "local_easting_m": -106649.071,
+        "residual_m": 25.169374387008023
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.17,
+          31.311
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08731n30",
+        "local_northing_m": -76044.482,
+        "local_easting_m": -78966.388,
+        "residual_m": 32.05886705055645
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.772,
+          31.626
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08731n50",
+        "local_northing_m": -40839.375,
+        "local_easting_m": -116464.01,
+        "residual_m": 37.632866263583146
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.848,
+          30.928
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08731s10",
+        "local_northing_m": -118296.675,
+        "local_easting_m": -110068.819,
+        "residual_m": 63.99459822876584
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.684,
+          30.76
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08731s30",
+        "local_northing_m": -136722.338,
+        "local_easting_m": -125941.926,
+        "residual_m": 52.968736538250155
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.673,
+          30.701
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08731s40",
+        "local_northing_m": -143220.927,
+        "local_easting_m": -127117.11,
+        "residual_m": 32.649833194616654
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.73,
+          30.953
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08731w10",
+        "local_northing_m": -115381.698,
+        "local_easting_m": -121311.692,
+        "residual_m": 43.51202520815973
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.54,
+          31.079
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08731w30",
+        "local_northing_m": -101158.818,
+        "local_easting_m": -139309.565,
+        "residual_m": 36.95553467715443
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.953,
+          31.964
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "087312-2",
+        "local_northing_m": -3517.596,
+        "local_easting_m": -98967.365,
+        "residual_m": 22.66894554052254
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.047,
+          31.944
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "087312-2E10",
+        "local_northing_m": -5777.038,
+        "local_easting_m": -90059.028,
+        "residual_m": 46.58376380781495
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.172,
+          31.943
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "087312-2E30",
+        "local_northing_m": -6052.692,
+        "local_easting_m": -78256.212,
+        "residual_m": 31.79050053550159
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.957,
+          32.051
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "087312-2N10",
+        "local_northing_m": 6131.951,
+        "local_easting_m": -98490.943,
+        "residual_m": 20.310759681065637
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.886,
+          32.248
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "087312-2N30",
+        "local_northing_m": 28064.689,
+        "local_easting_m": -104944.211,
+        "residual_m": 45.796291554280906
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.748,
+          32.41
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "087312-2N50",
+        "local_northing_m": 46172.999,
+        "local_easting_m": -117703.679,
+        "residual_m": 71.0422128378394
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.957,
+          31.889
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "087312-2S10",
+        "local_northing_m": -11841.787,
+        "local_easting_m": -98598.563,
+        "residual_m": 47.862806214631355
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.769,
+          31.612
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "087312-2S40",
+        "local_northing_m": -42323.613,
+        "local_easting_m": -116744.225,
+        "residual_m": 36.258294145204275
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.84,
+          31.954
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "087312-2W10",
+        "local_northing_m": -4477.893,
+        "local_easting_m": -109589.07,
+        "residual_m": 61.1882578607577
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.622,
+          31.968
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "087312-2W30",
+        "local_northing_m": -2705.384,
+        "local_easting_m": -130220.552,
+        "residual_m": 25.014201115938835
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.01,
+          30.941
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08831",
+        "local_northing_m": -117387.761,
+        "local_easting_m": 949.942,
+        "residual_m": 13.696321751516367
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.101,
+          30.987
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08831e10",
+        "local_northing_m": -112236.226,
+        "local_easting_m": 9664.569,
+        "residual_m": 53.24089503288737
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.314,
+          31.004
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08831e30",
+        "local_northing_m": -110326.556,
+        "local_easting_m": 29991.012,
+        "residual_m": 40.562900479235694
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.183,
+          31.065
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08831n10",
+        "local_northing_m": -103594.106,
+        "local_easting_m": 17487.557,
+        "residual_m": 49.4123583554706
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.012,
+          31.226
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08831n30",
+        "local_northing_m": -85752.919,
+        "local_easting_m": 1132.296,
+        "residual_m": 37.04835454955327
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.014,
+          31.338
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08831n40",
+        "local_northing_m": -73339.934,
+        "local_easting_m": 1355.565,
+        "residual_m": 49.7350774304567
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.07,
+          30.862
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08831s10",
+        "local_northing_m": -126100.736,
+        "local_easting_m": 6694.869,
+        "residual_m": 37.064023817265635
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.956,
+          30.727
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08831s30",
+        "local_northing_m": -141142.966,
+        "local_easting_m": -4199.151,
+        "residual_m": 58.93514486403443
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.998,
+          30.566
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08831s50",
+        "local_northing_m": -158896.384,
+        "local_easting_m": -199.782,
+        "residual_m": 45.44577488401309
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.886,
+          30.974
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08831w10",
+        "local_northing_m": -113721.971,
+        "local_easting_m": -10862.226,
+        "residual_m": 40.06173839597779
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.648,
+          30.946
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08831w30",
+        "local_northing_m": -116712.937,
+        "local_easting_m": -33593.723,
+        "residual_m": 69.69303852488967
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.942,
+          31.853
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08832",
+        "local_northing_m": -16292.176,
+        "local_easting_m": -5505.528,
+        "residual_m": 6.73510928414097
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.041,
+          31.835
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08832e10",
+        "local_northing_m": -18309.594,
+        "local_easting_m": 3861.197,
+        "residual_m": 25.12853302631506
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.254,
+          31.87
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08832e30",
+        "local_northing_m": -14365.951,
+        "local_easting_m": 23986.034,
+        "residual_m": 32.11817588407198
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.944,
+          31.927
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08832n10",
+        "local_northing_m": -8096.253,
+        "local_easting_m": -5272.683,
+        "residual_m": 34.74941207541593
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.868,
+          32.129
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08832n30",
+        "local_northing_m": 14355.772,
+        "local_easting_m": -12497.723,
+        "residual_m": 56.03723087548885
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.928,
+          32.3
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08832n50",
+        "local_northing_m": 33249.655,
+        "local_easting_m": -6796.859,
+        "residual_m": 10.935460741652548
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.917,
+          31.773
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08832s10",
+        "local_northing_m": -25142.381,
+        "local_easting_m": -7877.448,
+        "residual_m": 15.877183195088417
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.854,
+          31.587
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08832s30",
+        "local_northing_m": -45798.013,
+        "local_easting_m": -13833.536,
+        "residual_m": 42.44520641845969
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.826,
+          31.866
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08832w10",
+        "local_northing_m": -14830.36,
+        "local_easting_m": -16422.298,
+        "residual_m": 50.081456950215895
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          87.62,
+          31.849
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08832w30",
+        "local_northing_m": -16704.825,
+        "local_easting_m": -35970.352,
+        "residual_m": 30.61372508885875
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.763,
+          30.978
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08931",
+        "local_northing_m": -112976.314,
+        "local_easting_m": 72815.584,
+        "residual_m": 73.5695231411603
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.847,
+          30.929
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08931e10",
+        "local_northing_m": -118425.751,
+        "local_easting_m": 80907.966,
+        "residual_m": 17.39875762523203
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.066,
+          31.0
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08931e30",
+        "local_northing_m": -110358.873,
+        "local_easting_m": 101724.631,
+        "residual_m": 51.5235539019156
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.685,
+          31.054
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08931n10",
+        "local_northing_m": -104595.363,
+        "local_easting_m": 65347.182,
+        "residual_m": 65.35671556694399
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.752,
+          31.41
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08931n50",
+        "local_northing_m": -65097.209,
+        "local_easting_m": 71479.433,
+        "residual_m": 56.11309306023508
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.73,
+          30.552
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08931s50",
+        "local_northing_m": -160248.614,
+        "local_easting_m": 70044.083,
+        "residual_m": 53.27994356152608
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.621,
+          30.953
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08931w10",
+        "local_northing_m": -115864.995,
+        "local_easting_m": 59292.737,
+        "residual_m": 30.619276142280864
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.439,
+          30.979
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08931w30",
+        "local_northing_m": -113072.317,
+        "local_easting_m": 41905.69,
+        "residual_m": 17.858760277184995
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.161,
+          32.06
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08932",
+        "local_northing_m": 7237.111,
+        "local_easting_m": 109610.248,
+        "residual_m": 23.594354261886885
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.263,
+          32.058
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08932e10",
+        "local_northing_m": 7145.444,
+        "local_easting_m": 119270.554,
+        "residual_m": 32.850026750925224
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.439,
+          32.061
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08932e30",
+        "local_northing_m": 7660.611,
+        "local_easting_m": 135819.183,
+        "residual_m": 46.68814018246782
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.188,
+          31.981
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08932s10",
+        "local_northing_m": -1533.166,
+        "local_easting_m": 112203.371,
+        "residual_m": 76.24876400763632
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.371,
+          31.796
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08932s30",
+        "local_northing_m": -21808.614,
+        "local_easting_m": 129789.923,
+        "residual_m": 32.423227899223235
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.04,
+          32.125
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08932w10",
+        "local_northing_m": 14323.181,
+        "local_easting_m": 98144.398,
+        "residual_m": 46.283363759737384
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.829,
+          32.084
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "08932w30",
+        "local_northing_m": 9571.131,
+        "local_easting_m": 78194.192,
+        "residual_m": 67.45758048001609
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.61,
+          30.563
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "S045",
+        "local_northing_m": -159107.459,
+        "local_easting_m": 58493.389,
+        "residual_m": 22.624678879705197
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.619,
+          30.587
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "S046",
+        "local_northing_m": -156403.044,
+        "local_easting_m": 59339.002,
+        "residual_m": 60.43444484522811
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.643,
+          30.63
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "S047",
+        "local_northing_m": -151683.515,
+        "local_easting_m": 61575.9,
+        "residual_m": 32.814963724126386
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.686,
+          30.672
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "S048",
+        "local_northing_m": -146958.147,
+        "local_easting_m": 65716.069,
+        "residual_m": 48.94576958270071
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.696,
+          30.725
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "S049",
+        "local_northing_m": -141143.234,
+        "local_easting_m": 66637.985,
+        "residual_m": 22.006108863261115
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.712,
+          30.738
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "S050",
+        "local_northing_m": -139616.256,
+        "local_easting_m": 68109.707,
+        "residual_m": 70.414662886625
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.736,
+          30.787
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "S051",
+        "local_northing_m": -134219.694,
+        "local_easting_m": 70454.271,
+        "residual_m": 42.03081297620124
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.733,
+          30.825
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "S052",
+        "local_northing_m": -130047.319,
+        "local_easting_m": 70110.637,
+        "residual_m": 31.95888857127983
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.71,
+          30.861
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "S053",
+        "local_northing_m": -125991.45,
+        "local_easting_m": 67927.458,
+        "residual_m": 72.47821844156387
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.719,
+          30.943
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "S054",
+        "local_northing_m": -116959.89,
+        "local_easting_m": 68692.56,
+        "residual_m": 20.90414402665153
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.694,
+          31.101
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "S056",
+        "local_northing_m": -99464.033,
+        "local_easting_m": 66189.766,
+        "residual_m": 20.78716212985839
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.696,
+          31.142
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "S057",
+        "local_northing_m": -94943.494,
+        "local_easting_m": 66336.237,
+        "residual_m": 45.82236937565124
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.738,
+          31.181
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "S058",
+        "local_northing_m": -90533.363,
+        "local_easting_m": 70339.925,
+        "residual_m": 24.832180275324195
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.741,
+          31.216
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "S059",
+        "local_northing_m": -86679.903,
+        "local_easting_m": 70615.857,
+        "residual_m": 36.786816226754745
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.903,
+          31.305
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "S062",
+        "local_northing_m": -76704.042,
+        "local_easting_m": 85934.753,
+        "residual_m": 17.435071121433616
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.921,
+          31.339
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "S063",
+        "local_northing_m": -72844.523,
+        "local_easting_m": 87605.045,
+        "residual_m": 60.13488050462348
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.019,
+          31.419
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "S064",
+        "local_northing_m": -63923.28,
+        "local_easting_m": 96811.845,
+        "residual_m": 58.13223190511868
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.015,
+          31.448
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "S065",
+        "local_northing_m": -60687.788,
+        "local_easting_m": 96401.72,
+        "residual_m": 72.72626147029945
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.127,
+          31.502
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "S066",
+        "local_northing_m": -54643.815,
+        "local_easting_m": 107067.846,
+        "residual_m": 30.833972002393832
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.174,
+          31.52
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "S067",
+        "local_northing_m": -52648.193,
+        "local_easting_m": 111486.863,
+        "residual_m": 42.804768763371534
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.276,
+          31.581
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "S068",
+        "local_northing_m": -45778.134,
+        "local_easting_m": 121101.303,
+        "residual_m": 46.00350803979959
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.354,
+          31.626
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "S069",
+        "local_northing_m": -40608.919,
+        "local_easting_m": 128408.486,
+        "residual_m": 51.56558235889976
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.421,
+          31.685
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "S070",
+        "local_northing_m": -34080.393,
+        "local_easting_m": 134674.157,
+        "residual_m": 59.0349804235777
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.385,
+          31.758
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "S071",
+        "local_northing_m": -26040.781,
+        "local_easting_m": 131201.067,
+        "residual_m": 63.063331708320405
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.337,
+          31.92
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "S073",
+        "local_northing_m": -8056.233,
+        "local_easting_m": 126437.81,
+        "residual_m": 25.318593780306436
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.261,
+          31.982
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "S074",
+        "local_northing_m": -1350.075,
+        "local_easting_m": 119128.408,
+        "residual_m": 70.04423094319559
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.699,
+          31.329
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "sd14_z",
+        "local_northing_m": -74184.8,
+        "local_easting_m": 66543.78,
+        "residual_m": 46.61999043088078
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.7,
+          31.387
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "sd15_z",
+        "local_northing_m": -67743.679,
+        "local_easting_m": 66560.968,
+        "residual_m": 9.763209493174735
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.627,
+          31.454
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "sd16_z",
+        "local_northing_m": -60292.036,
+        "local_easting_m": 59542.959,
+        "residual_m": 63.95096202483529
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.569,
+          31.496
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "sd17_z",
+        "local_northing_m": -55743.804,
+        "local_easting_m": 54026.965,
+        "residual_m": 21.9380015773964
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.496,
+          31.525
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "sd18_z",
+        "local_northing_m": -52523.185,
+        "local_easting_m": 47082.039,
+        "residual_m": 19.42929187460588
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.454,
+          31.607
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "sd19_z",
+        "local_northing_m": -43510.461,
+        "local_easting_m": 43036.014,
+        "residual_m": 47.81435617612395
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.473,
+          31.653
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "sd20_z",
+        "local_northing_m": -38370.241,
+        "local_easting_m": 44858.244,
+        "residual_m": 19.427503788858772
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.521,
+          31.683
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "sd21_z",
+        "local_northing_m": -35061.34,
+        "local_easting_m": 49385.572,
+        "residual_m": 46.84418432360874
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.495,
+          31.784
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "sd22_z",
+        "local_northing_m": -23801.087,
+        "local_easting_m": 46859.521,
+        "residual_m": 29.007666684079197
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.516,
+          31.839
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "sd23_z",
+        "local_northing_m": -17707.999,
+        "local_easting_m": 48797.84,
+        "residual_m": 26.39565744935283
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.539,
+          31.866
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "sd24_z",
+        "local_northing_m": -14775.24,
+        "local_easting_m": 51014.819,
+        "residual_m": 65.46214667867183
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.536,
+          31.94
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "sd26_z",
+        "local_northing_m": -6494.451,
+        "local_easting_m": 50642.803,
+        "residual_m": 25.72455733816276
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.612,
+          32.029
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "sd28_z",
+        "local_northing_m": 3387.378,
+        "local_easting_m": 57791.524,
+        "residual_m": 8.144872880483202
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.624,
+          32.099
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "sd30_z",
+        "local_northing_m": 11183.631,
+        "local_easting_m": 58832.439,
+        "residual_m": 46.92094612123842
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.656,
+          32.202
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "sd32_z",
+        "local_northing_m": 22625.598,
+        "local_easting_m": 61868.67,
+        "residual_m": 57.61891183756351
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.646,
+          32.304
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "sd34_z",
+        "local_northing_m": 33901.602,
+        "local_easting_m": 60800.704,
+        "residual_m": 6.828106260379747
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.193,
+          32.061
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "tbt553",
+        "local_northing_m": 7334.9,
+        "local_easting_m": 112646.15,
+        "residual_m": 72.52149085901465
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          89.138,
+          32.227
+        ]
+      },
+      "properties": {
+        "feature_type": "station_control",
+        "name": "tbt555",
+        "local_northing_m": 25692.706,
+        "local_easting_m": 107233.203,
+        "residual_m": 62.05145100803125
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              85.5476905491591,
+              30.433527371553502
+            ],
+            [
+              89.51526305162494,
+              30.44873885384596
+            ],
+            [
+              89.54874392057157,
+              32.504281639084276
+            ],
+            [
+              85.49344409022444,
+              32.489715831040854
+            ],
+            [
+              85.5476905491591,
+              30.433527371553502
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "feature_type": "model_core_boundary",
+        "northing_cell_count": 76,
+        "easting_cell_count": 127
+      }
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "appId": "com.nozomi.mt3d",
+  "productName": "3DMT",
+  "electronDist": "node_modules/electron/dist",
+  "extraMetadata": {
+    "main": "electron/main.cjs",
+    "version": "0.1.0",
+    "description": "三维大地电磁可视化平台",
+    "author": "nozomi"
+  },
+  "directories": {
+    "output": "release",
+    "buildResources": "buildResources"
+  },
+  "files": [
+    "electron/**/*",
+    "buildResources/3dmt.ico",
+    "package.json"
+  ],
+  "extraResources": [
+    {
+      "from": "../backend/dist/mt3d-backend",
+      "to": "backend",
+      "filter": ["**/*"]
+    }
+  ],
+  "win": {
+    "icon": "buildResources/3dmt.ico",
+    "target": [
+      {
+        "target": "nsis",
+        "arch": ["x64"]
+      }
+    ]
+  },
+  "nsis": {
+    "oneClick": false,
+    "perMachine": false,
+    "allowToChangeInstallationDirectory": true,
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true
+  }
+}
